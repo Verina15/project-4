@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Real Estate</title>
+     <link rel="stylesheet" href="css/style.css"/>
+    <link rel="stylesheet" href="css/all.css"/>
+
+</head>
+<body>
+
+
+    <header>
+
+        <div class="logo">
+            <img src="images/sticker.webp" alt="Logo">
+            <h2>Real Estate</h2>
+        </div>
+
+       <ul id="links">
+                      <li><a href="login.html">login</a></li>
+                      <li><a href="register.html">register</a></li>
+                  </ul>
+                   <ul id="user_info">
+                      <li><a href="#" id="user"></a></li>
+                      <li class="shopping_cart">
+                          <i class="fas fa-shopping-cart"></i>
+                          <span class="badge"></span>
+  
+                          <div class="carts_products">
+                               <div></div>
+                              <a href="cart.html">View All Products</a>
+                          </div>
+                      </li>
+                      <li><a href="login.html" id="logout">Log Out</a></li>
+                    </ul>
+    </header>
+
+<!-- /////////////// -->
+ <section class="search">
+
+    <select id="searchSelect">
+        <option value="all">Search by...</option>
+        <option value="propertyType">Search by Property Type</option>
+        <option value="location">Search by Location</option>
+    </select>
+
+    <input type="text" id="searchInput" placeholder="Search">
+
+    <button type="button" id="searchBtn">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        Search
+    </button>
+
+</section>
+
+<!-- ////////////////////////// -->
+    <section class="properties">
+
+      
+        <div class="card">
+            <img src="images/photo_9_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+                <p><i class="fa-solid fa-building"></i> Property Type: Office</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: Downtown Cairo</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 2,300,000 EGP</p>
+<pre><i class="fas fa-info-circle"></i> Details
+ <i class="fas fa-expand-arrows-alt"></i> Area: 10 m²
+ <i class="fas fa-door-closed"></i> Rooms: 1 Workspace
+A sleek, ultra-compact office corner optimized for high-end professional use. It focuses on essential functionality with integrated storage and minimalist design, perfect for a dedicated work nook.</pre>
+                <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+        
+        <!-- <div class="card">
+            <img src="images/photo_3_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+             <p><i class="fa-solid fa-house"></i> Property Type: Villa</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: New Cairo</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 24,000,000 EGP</p>
+                              <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+
+       
+        <div class="card">
+            <img src="images/photo_17_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+        <p><i class="fa-solid fa-house-chimney"></i> Property Type: Chalet</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: North Coast</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 1,900,000 EGP</p>
+                             <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+
+       
+        <div class="card">
+            <img src="images/photo_7_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+                <p><i class="fa-solid fa-building"></i> Property Type: Office</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: Maadi</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 1,500,000 EGP</p>
+                              <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+
+        
+        <div class="card">
+            <img src="images/photo_1_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+               <p><i class="fa-solid fa-house"></i> Property Type: Villa</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: New Cairo</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 15,500,000 EGP</p>
+                              <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+
+    
+        <div class="card">
+            <img src="images/photo_11_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+                <p><i class="fa-solid fa-building-user"></i> Property Type: Apartment</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: New Capital</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 2,300,000 EGP</p>
+                              <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+
+    
+        <div class="card">
+            <img src="images/photo_13_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+                <p><i class="fa-solid fa-building-user"></i> Property Type: Apartment</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: New Cairo</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 3,500,000 EGP</p>
+                              <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/photo_15_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+                <p><i class="fa-solid fa-building-user"></i> Property Type: Apartment</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: Sheikh Zayed</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 3,000,000 EGP </p>
+              <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/photo_5_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+                <p><i class="fa-solid fa-house"></i> Property Type: Villa</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: Sheikh Zayed</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 14,000,000 EGP</p>
+              <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+            
+        <div class="card">
+            <img src="images/photo_2_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+               <p><i class="fa-solid fa-house"></i> Property Type: Villa</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: New Cairo</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 12,500,000 EGP</p>
+              <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/photo_4_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+                <p><i class="fa-solid fa-house"></i> Property Type: Villa</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: Fifth Settlement</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 17,000,000 EGP</p>
+                              <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+                              </div>
+</div>
+        </div>
+
+
+        <div class="card">
+            <img src="images/photo_6_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+                <p><i class="fa-solid fa-house"></i> Property Type: Villa</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: New Cairo</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 22,000,000 EGP</p>
+                              <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/photo_8_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+                <p><i class="fa-solid fa-building"></i> Property Type: Office</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: New Cairo</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 2,000,000 EGP</p>
+                      <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/photo_10_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+                <p><i class="fa-solid fa-building"></i> Property Type: Office</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: New Cairo</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 1,800,000 EGP</p>
+                             <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <img src="images/photo_12_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+               <p><i class="fa-solid fa-building-user"></i> Property Type: Apartment</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: Sheikh Zayed</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 3,800,000 EGP</p>
+              <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+        <div class="card">
+            <img src="images/photo_14_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+<p><i class="fa-solid fa-building-user"></i> Property Type: Apartment</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: New Cairo</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 3,200,000 EGP</p>
+                              <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/photo_16_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+                <p><i class="fa-solid fa-house-chimney"></i> Property Type: Chalet</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: Ain Sokhna</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 2,500,000 EGP</p>
+                             <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/photo_18_2026-07-13_07-28-44.jpg" alt="">
+            <div class="info">
+                <p><i class="fa-solid fa-building-user"></i> Property Type: Apartment</p>
+<p><i class="fa-solid fa-location-dot"></i> Location: Sheikh Zayed</p>
+<p><i class="fa-solid fa-circle-check"></i> Status: For Sale</p>
+<p><i class="fa-solid fa-tag"></i> Price: 3,600,000 EGP</p>
+                              <div class="actions">
+                    <i class="fa-solid fa-heart heart"></i>
+    <button>Add to Cart</button>
+</div>
+            </div>
+        </div> -->
+
+    </section>
+    <script src="js/user.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
